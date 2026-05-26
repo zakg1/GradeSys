@@ -1,0 +1,11 @@
+@GradeManagement.Api_HostAddress = http://localhost:5259
+
+GET {{GradeManagement.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{GradeManagement.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

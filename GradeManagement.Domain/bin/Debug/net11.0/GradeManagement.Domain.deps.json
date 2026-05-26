@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "GradeManagement.Domain/1.0.0": {
+        "runtime": {
+          "GradeManagement.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GradeManagement.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

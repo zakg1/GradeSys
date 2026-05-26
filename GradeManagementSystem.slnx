@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GradeManagement.Api/GradeManagement.Api.csproj" />
+  <Project Path="GradeManagement.Domain/GradeManagement.Domain.csproj" />
+  <Project Path="GradeManagement.Infrastructure/GradeManagement.Infrastructure.csproj" />
+</Solution>

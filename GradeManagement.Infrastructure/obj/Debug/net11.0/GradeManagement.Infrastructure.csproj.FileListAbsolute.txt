@@ -1,0 +1,5 @@
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Infrastructure\obj\Debug\net11.0\GradeManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Infrastructure\obj\Debug\net11.0\GradeManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Infrastructure\obj\Debug\net11.0\GradeManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Infrastructure\obj\Debug\net11.0\GradeManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Infrastructure\obj\Debug\net11.0\GradeManagement.Infrastructure.csproj.CoreCompileInputs.cache

@@ -1,0 +1,11 @@
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\bin\Debug\net11.0\GradeManagement.Domain.deps.json
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\bin\Debug\net11.0\GradeManagement.Domain.dll
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\bin\Debug\net11.0\GradeManagement.Domain.pdb
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\GradeManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\GradeManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\GradeManagement.Domain.AssemblyInfo.cs
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\GradeManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\GradeManagement.Domain.dll
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\refint\GradeManagement.Domain.dll
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\GradeManagement.Domain.pdb
+C:\Users\White-Nigga\OneDrive\Desktop\GradeManagementSystem\GradeManagement.Domain\obj\Debug\net11.0\ref\GradeManagement.Domain.dll
